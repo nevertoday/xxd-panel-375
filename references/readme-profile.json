@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 375｜Die-Cut Sticker Callouts: keeps the photograph and turns the design side into a doodle-annotated photo-cutout meme on a warm white ground. It distils the subject and its hugging scene into one irregular organic cutout keeping real texture and natural hues, lifted off the achromatic ground by a die-cut white border and one wobbly marker outline in strong contrast. Centred slightly low with even margins, it sits beneath a bold two-line marker headline voiced in the first person about a concrete object, action or place — never reflective sayings, Simplified characters when Chinese — with a curved arrow, symmetrical callouts pointing inward, and sparse corner dashes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-375 or asks for a die-cut photo sticker, marker callouts or playful meme layout from a photo.",
+  "short_description": "白边贴纸批注：把主体连贴身场景剪成模切白边贴纸，在暖白底上配抖动马克笔大字与对称短标注",
+  "zh-CN": {
+    "name": "白边贴纸批注",
+    "tagline": "把主体连贴身场景剪成白边抖线贴纸，在暖白底上配马克笔标题和对称短标注。",
+    "look": "上半留着原照片的真实摄影风貌，不额外加字；下半以暖白底色呈现一张实拍抠像涂鸦批注梗图。它从照片里提炼出主体连同贴身场景，沿外形剪成一整块不规则有机形状，保留原本的实拍质感与自然色相，外圈套上模切白边和一笔抖动的无彩马克笔单线，把实拍块从高调暖白的底色上托出来，墨线与底色拉开干脆的明度对比，透出松弛俏皮的气息。画面按中轴左右均衡排布，实拍块居中偏下、占去主要面积，四边留出齐整边距，把视觉重心稳稳压在下半，零星短线只点缀在角落留白里。顶部居中是粗大的两行标题，用一根弯箭头指向主体，左右对称排着几组指向内部的短标注与引线箭头；所有字都出自同一支马克笔，写中文时一律用简体，标题只挑照片里的具体物件、动作或地点写成第一人称心声，不写抒情感悟。",
+    "traits": [
+      "实拍抠像与贴身场景",
+      "模切白边与抖动马克笔线",
+      "暖白无彩底与强对比墨线",
+      "中轴对称与四周引线标注",
+      "第一人称心声马克笔大字"
+    ],
+    "good": [
+      "松弛或带点喜剧感的人与宠物日常：趴在办公桌打盹的人、裹着毯子的狗、穿毛绒袜抬起双脚、戴墨镜的小狗",
+      "自带贴身小场景的饮食与桌面小物：床上的早餐托盘、配咖啡的可颂、摊开的书和茶杯、野餐布上的零食",
+      "轮廓完整、适合拆出细节打趣的物件或小角落：两棵树间的吊床、墙边的旧单车、阳台的陶土花盆、床头小台灯"
+    ],
+    "poor": [
+      "缺乏明确轮廓块面的辽阔风景、整条密集街道或大场面人群，不好剪成一整块贴纸",
+      "需要庄重、严肃或克制纪实气质的照片，俏皮的梗图口吻与涂鸦箭头会显得违和",
+      "想把主体重画成插画、给暖白底或墨线上彩、改用印刷体排版，或写抒情感悟标题的需求"
+    ]
+  },
+  "en": {
+    "name": "Die-Cut Sticker Callouts",
+    "tagline": "Turns your subject and close scene into a white-bordered sticker on warm white with playful marker callouts.",
+    "look": "The upper half keeps the photograph in its true photographic look with no added words, while the lower half turns it into a doodle-annotated photo-cutout meme on a warm white ground. It distils the subject together with the scene hugging it, cut along its silhouette into one irregular organic block that keeps its real photographic texture and original natural hues; a die-cut white border and a single wobbly achromatic marker outline lift the block off the high-key warm ground in crisp value contrast for a relaxed, playful sticker-meme feel. Balanced symmetrically along the central axis, the cutout sits centred slightly low so it fills most of the space with even margins on all four sides and anchors the visual weight in the lower half, while sparse dashes appear only in the empty corners. Centred at the top sits a bold two-line headline with a curved arrow pointing to the subject, flanked symmetrically left and right by short callouts with inward leader arrows; all lettering is drawn with the same marker (using Simplified characters when written in Chinese), and the headline voices a concrete object, action or place from the photo in the first person rather than reflective sayings.",
+    "traits": [
+      "Photo cutout with hugging scene",
+      "Die-cut white border and wobbly outline",
+      "Warm white ground and high-contrast ink",
+      "Symmetrical inward arrow callouts",
+      "First-person marker headline"
+    ],
+    "good": [
+      "Relaxed or amusing everyday moments with people or pets: someone napping at a desk, a dog wrapped in a blanket, feet up in fuzzy socks, a pet in sunglasses",
+      "Food, drinks or tabletop clusters with small companion items: a breakfast tray on a bed, croissant and coffee on a plate, picnic snacks on a cloth, an open book beside tea",
+      "Distinct objects or compact leisure spots with details worth teasing: a hammock between palms, a vintage bicycle by a wall, potted balcony plants, a bedside lamp"
+    ],
+    "poor": [
+      "Sweeping landscapes, crowded streets or large group shots without a clear subject-and-setting cluster to cut into one sticker block",
+      "Formal, solemn or quiet documentary photos where witty sticker-meme annotations and wobbly arrows would clash",
+      "Requests to illustrate the subject, tint the warm white ground or marker lines, use printed fonts, or write reflective sayings"
+    ]
+  },
+  "ja": {
+    "name": "白縁ステッカー注釈",
+    "tagline": "主役と身近な場面を白縁の切り抜きステッカーにし、暖白地にマーカー文字と対称の矢印注釈を添えます。",
+    "look": "上半分は元の写真を自然な写りのまま文字を足さずに残し、下半分は暖かい白地の上で落書き注釈つきの写真切り抜きネタ画像に仕上げます。写真から主役とすぐそばの場面をひとまとめにすくい取り、輪郭に沿って不規則な有機的ブロックとして切り抜くため、実写の質感と自然な色味はそのまま生き、型抜きの白い縁取りと揺らいだ単線の無彩色マーカー縁が明るい暖白地から切り抜きをくっきり浮かび上がらせて、力の抜けたお茶目なステッカー感を伝えます。画面は中軸で左右対称に整え、切り抜きを中央やや下に大きく据えて四辺に均等な余白を取り、視覚の重心を下半分に落ち着かせ、まばらな短い線は四隅の空きだけに散らします。上部中央には太い二行の見出しを置いて曲がった矢印で主役を指し、左右対称に並ぶ短い注釈から内側へ引き出し矢印を集めますが、文字はすべて同じマーカーで書かれ（中国語を使う場合は簡体字のみ）、見出しには感想や格言ではなく写真の中の具体的な物や動き、場所を一人称の心の声として語ります。",
+    "traits": [
+      "身近な場面ごとの実写切り抜き",
+      "型抜き白縁と揺らいだマーカー線",
+      "暖白地と高コントラストな無彩墨線",
+      "左右対称の引き出し矢印注釈",
+      "一人称の心の声を語る太字見出し"
+    ],
+    "good": [
+      "くつろいだり少し可笑しかったりする人物やペットの日常：机でうたた寝する人、毛布にくるまる犬、もこもこ靴下で足を伸ばす場面、サングラス姿の犬",
+      "周囲の小物ごとまとまりやすい食卓や手元の場面：ベッド上の朝食トレイ、クロワッサンとコーヒーの皿、敷物の上のピクニックおやつ、本とお茶",
+      "細部にツッコミを入れやすい物や小さな憩いの場：ヤシの間のハンモック、壁際の古い自転車、ベランダの素焼き鉢、枕元の小さなランプ"
+    ],
+    "poor": [
+      "ひと塊のステッカーとして切り出しにくい広大な風景、密集した通り、大人数の集合写真",
+      "厳粛さや静かな記録性を重んじる写真（軽快なネタ画像風の注釈や手描き矢印が雰囲気に合いません）",
+      "主役をイラストに描き変えたい、暖白地や墨線に色を付けたい、活字フォントを使いたい、感想めいた言葉を載せたい場合"
+    ]
+  },
+  "ko": {
+    "name": "흰 테두리 스티커 주석",
+    "tagline": "주체와 바로 붙은 장면을 흰 테두리 스티커로 오려, 따뜻한 흰 바탕에 마커 제목과 대칭 주석을 더합니다.",
+    "look": "위쪽은 원래 사진의 실제 촬영 느낌을 글자 없이 그대로 두고, 아래쪽은 따뜻한 흰 바탕 위에 낙서 주석을 곁들인 실사 컷아웃 밈 이미지로 꾸밉니다. 사진 속 주체와 바로 맞닿은 장면을 함께 골라 외곽선을 따라 불규칙한 유기적 덩어리로 오려 내어 실사 질감과 원래의 자연스러운 색감을 그대로 살리고, 다이컷 흰 테두리와 흔들리는 무채색 마커 단선 외곽이 밝고 따뜻한 바탕 위로 사진 덩어리를 또렷이 띄워 편안하고 장난기 어린 스티커 분위기를 전합니다. 화면은 중심축 대칭으로 균형을 잡아 사진 덩어리를 가운데에서 살짝 아래쪽에 크게 놓아 네 가장자리에 고른 여백을 남기고 시각적 무게중심을 아래쪽에 두며, 성긴 짧은 선들은 비어 있는 모서리 여백에만 흩뿌립니다. 위쪽 가운데에는 굵은 두 줄 제목이 굽은 화살표로 주체를 가리키고 좌우 대칭으로 놓인 짧은 주석들이 안쪽을 향해 화살표로 모이며, 모든 글씨는 같은 마커로 쓰고(중국어를 쓸 때는 간체자만 사용) 제목은 감상문 대신 사진 속 구체적인 사물이나 동작, 장소를 일인칭 속마음으로 풀어냅니다.",
+    "traits": [
+      "밀착 장면까지 담은 실사 컷아웃",
+      "흰 테두리와 흔들리는 마커 외곽선",
+      "따뜻한 흰 바탕과 강한 대비의 먹선",
+      "좌우 대칭 안쪽 화살표 짧은 주석",
+      "일인칭 속마음의 굵은 마커 제목"
+    ],
+    "good": [
+      "느긋하거나 유쾌한 인물·반려동물 일상: 책상에 엎드려 조는 사람, 담요에 돌돌 말린 강아지, 수면 양말을 신고 발을 올린 모습, 선글라스를 쓴 강아지",
+      "주변 소품과 한 덩어리로 묶이는 음식·테이블 장면: 침대 위 아침 쟁반, 크루아상과 커피 접시, 돗자리 위 피크닉 간식, 펼쳐 둔 책과 찻잔",
+      "세부 요소를 짚어 농담하기 좋은 사물이나 작은 휴식 공간: 야자수 사이 해먹, 벽 앞 낡은 자전거, 발코니 토분 화분, 침대 옆 스탠드"
+    ],
+    "poor": [
+      "한 덩어리 스티커로 오려 내기 어려운 광활한 풍경, 복잡한 거리 전체, 인파가 몰린 단체 사진",
+      "엄숙하거나 진지한 기록 사진처럼 장난스러운 밈 어투와 흔들리는 화살표 주석이 어울리지 않는 경우",
+      "주체를 일러스트로 다시 그리거나, 바탕과 먹선에 색을 입히거나, 인쇄체 글꼴을 쓰거나, 감상적인 문구를 제목으로 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "ملصق مقصوص بتعليقات",
+    "tagline": "يقصّ العنصر ومحيطه القريب كملصق بإطار أبيض فوق أرضية بيضاء دافئة، مع عنوان وتعليقات مرحة بقلم تخطيط.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي الحقيقي للصورة من دون إضافة أي كلمات، بينما يحوّل النصف السفلي المشهد إلى صورة ساخرة من قصاصة فوتوغرافية مع تعليقات مرسومة فوق أرضية بيضاء دافئة. يستخلص التصميم العنصر الأساسي مع المشهد الملاصق له ويقصّه على امتداد محيطه في كتلة عضوية غير منتظمة تحفظ ملمس الصورة الحقيقي وألوانها الطبيعية كما هي، ثم يرفعها عن الأرضية الدافئة الساطعة عبر حافة بيضاء مقصوصة وخط محيط مفرد متموج بقلم تخطيط لا لوني ذي تباين واضح في القيمة، ليبثّ إحساساً مسترخياً ومرحاً. يقوم التكوين على تماثل متوازن حول المحور الوسطي، فتستقر الكتلة الفوتوغرافية في المنتصف مائلة قليلاً إلى الأسفل لتشغل المساحة الكبرى مع هوامش متساوية على الجوانب الأربعة وثقل بصري في النصف السفلي، ولا تتناثر الشرطات القصيرة القليلة إلا في فراغات الزوايا. وفي أعلى الوسط يظهر عنوان عريض من سطرين يقوده سهم منحنٍ نحو العنصر، وتحيط به يميناً ويساراً بانتظام متماثل تعليقات قصيرة تتجه أسهمها إلى الداخل؛ وتُكتب الحروف كلها بقلم التخطيط نفسه (وبالأحرف الصينية المبسطة عند استخدام الصينية)، ويصوغ العنوان حديث نفس بصيغة المتكلم عن غرض أو فعل أو مكان محدد في الصورة من دون عبارات تأمّلية.",
+    "traits": [
+      "قصاصة فوتوغرافية مع المشهد الملاصق",
+      "حافة بيضاء مقصوصة وخط قلم متموج",
+      "أرضية بيضاء دافئة وخطوط عالية التباين",
+      "تعليقات متماثلة بأسهم تتجه للداخل",
+      "عنوان عريض بلسان المتكلم بقلم واحد"
+    ],
+    "good": [
+      "لحظات يومية مسترخية أو طريفة لأشخاص وحيوانات أليفة: شخص يغفو على مكتبه، كلب ملفوف ببطانية، قدمان بجوارب صوفية دافئة، كلب يرتدي نظارة شمسية",
+      "تجمعات طعام وشراب وأغراض صغيرة يمكن قصّها معاً: صينية إفطار على السرير، كرواسون وقهوة على طبق، وجبات نزهة على مفرش، كتاب مفتوح بجانب فنجان شاي",
+      "أغراض واضحة أو زوايا استراحة تتيح تعليقات خفيفة: أرجوحة شبكية بين نخلتين، دراجة قديمة أمام جدار، أصص فخارية في الشرفة، مصباح جانبي للسرير"
+    ],
+    "poor": [
+      "المناظر الطبيعية الواسعة أو الشوارع المزدحمة أو الحشود الكبيرة التي يصعب قصّها في كتلة ملصق واحدة واضحة",
+      "الصور الرسمية أو الجادّة أو الوثائقية الهادئة التي تتعارض أجواؤها مع روح الملصق الساخر وأسهم التعليقات المرحة",
+      "الرغبة في تحويل العنصر إلى رسم توضيحي، أو تلوين الأرضية والخطوط، أو استخدام خطوط مطبعية، أو كتابة عبارات تأمّلية في العنوان"
+    ]
+  }
+}
