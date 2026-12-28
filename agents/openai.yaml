@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 375"
-  short_description: "白边贴纸批注：把主体连贴身场景剪成模切白边贴纸，在暖白底上配抖动马克笔大字与对称短标注"
+  short_description: "白边实拍块·马克笔批注·日常拆解图：把主体连贴身场景剪成模切白边贴纸，在暖白底上配抖动马克笔大字与对称短标注"
   default_prompt: "Use $xxd-panel-375 to turn my photo into Die-Cut Sticker Callouts artwork."

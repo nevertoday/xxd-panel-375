@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 375｜Die-Cut Sticker Callouts: keeps the photograph and turns the design side into a doodle-annotated photo-cutout meme on a warm white ground. It distils the subject and its hugging scene into one irregular organic cutout keeping real texture and natural hues, lifted off the achromatic ground by a die-cut white border and one wobbly marker outline in strong contrast. Centred slightly low with even margins, it sits beneath a bold two-line marker headline voiced in the first person about a concrete object, action or place — never reflective sayings, Simplified characters when Chinese — with a curved arrow, symmetrical callouts pointing inward, and sparse corner dashes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-375 or asks for a die-cut photo sticker, marker callouts or playful meme layout from a photo.",
-  "short_description": "白边贴纸批注：把主体连贴身场景剪成模切白边贴纸，在暖白底上配抖动马克笔大字与对称短标注",
+  "short_description": "白边实拍块·马克笔批注·日常拆解图：把主体连贴身场景剪成模切白边贴纸，在暖白底上配抖动马克笔大字与对称短标注",
   "zh-CN": {
-    "name": "白边贴纸批注",
+    "name": "白边实拍块·马克笔批注·日常拆解图",
+    "old_name": "白边贴纸批注",
+    "open": "白边和抖动黑线托起实拍块。顶上两行粗黑大字领着箭头，替图里的东西吐槽。",
+    "points": [
+      {
+        "title": "躺平的人也在听歌",
+        "text": "草坪午睡那张，人抬手挡脸，白耳机线垂在上衣前。右下箭头指着线，写「用耳机听喜欢的音乐♪」。添上这枚音符，停住的画面就响起了歌。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "野鸭子聊起打卡和躺平",
+        "text": "湖边绿头鸭那张，羽毛和泥草外绕着白边和歪黑线。云朵框写着「不赶路不打卡」和「躺平」。野生水鸟说起打工人的话，正经生态照就歪成了贴纸梗图。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "批注别写「这是一只鸭子」，让它自己开口：「正在晒太阳发呆」。一换成第一人称，照片就有了脾气，看的人会替它接下一句。探店照也能用，让冰块抱怨自己快化了。",
+    "trick_prompt": "暖白底实拍抠像梗图，主体连贴身场景剪块，加模切白边和抖动黑线；顶上两行粗黑字，四周弯箭头配第一人称批注。",
+    "when": "姿态清楚的生活照：打盹的猫狗、桌上的咖啡、摊开的书。",
     "tagline": "把主体连贴身场景剪成白边抖线贴纸，在暖白底上配马克笔标题和对称短标注。",
     "look": "上半留着原照片的真实摄影风貌，不额外加字；下半以暖白底色呈现一张实拍抠像涂鸦批注梗图。它从照片里提炼出主体连同贴身场景，沿外形剪成一整块不规则有机形状，保留原本的实拍质感与自然色相，外圈套上模切白边和一笔抖动的无彩马克笔单线，把实拍块从高调暖白的底色上托出来，墨线与底色拉开干脆的明度对比，透出松弛俏皮的气息。画面按中轴左右均衡排布，实拍块居中偏下、占去主要面积，四边留出齐整边距，把视觉重心稳稳压在下半，零星短线只点缀在角落留白里。顶部居中是粗大的两行标题，用一根弯箭头指向主体，左右对称排着几组指向内部的短标注与引线箭头；所有字都出自同一支马克笔，写中文时一律用简体，标题只挑照片里的具体物件、动作或地点写成第一人称心声，不写抒情感悟。",
     "traits": [
